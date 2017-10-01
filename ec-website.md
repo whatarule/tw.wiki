@@ -6,8 +6,8 @@ ECサイトの構築について調べてみた。
 1. EC-cube + 決済モジュール
 - amazon payは制作会社経由のみ
 2. Wordpress + プラグイン（woo commerce）
-	公式HP [https://woocommerce.com/]
-	日本語HP（非公式？） [https://wc.artws.info/]
+	公式HP (https://woocommerce.com/)
+	日本語HP（非公式？） (https://wc.artws.info/)
 - 無料
 - 要セキュリティ対策
 - amazon pay対応
@@ -19,29 +19,29 @@ ECサイトの構築について調べてみた。
 
 ## クレジットカード情報 について
 - EC-cubeを使うなら、むしろ「保持してはいけない」
-	[https://www.ec-cube.net/card\_security/]
+	(https://www.ec-cube.net/card\_security/)
 
 ## Webサービス について
 - baseの無料範囲で足りるなら一番手軽かも。
 
 ### base
-[https://thebase.in/]
+(https://thebase.in/)
 - 無料範囲が多機能
 - 月額課金による個別機能拡張
-	[https://apps.thebase.in/]
+	(https://apps.thebase.in/)
 ### stores
-[https://stores.jp/]
+(https://stores.jp/)
 - baseの競合
 - ¥980-/月
 ### カラーミーショップ
-[https://shop-pro.jp/]
+(https://shop-pro.jp/)
 - より多機能
 - ¥900-/月〜
-	[https://shop-pro.jp/pricing]
+	(https://shop-pro.jp/pricing)
 - amazon pay対応（¥2000-/月）
 ### （参考）goope
 [https://goope.jp/]
 - Webサイト作成用
 - ¥1000-/月〜
-	[https://goope.jp/service/price]
+	(https://goope.jp/service/price)
 - ¥100-/月でカラーミーショップと連携
