@@ -18,8 +18,8 @@ ECサイトの構築について調べてみた。
 - wordpressとは別サイトとして管理
 
 ## クレジットカード情報 について
-- EC-cubeを使うなら、むしろ「保持してはいけない」
-	(https://www.ec-cube.net/card\_security/)
+- EC-cubeを使うなら、むしろ「保持してはいけない」  
+(https://www.ec-cube.net/card_security/)
 
 ## Webサービス について
 - baseの無料範囲で足りるなら一番手軽かも。
@@ -27,8 +27,8 @@ ECサイトの構築について調べてみた。
 ### base
 (https://thebase.in/)
 - 無料範囲が多機能
-- 月額課金による個別機能拡張
-	(https://apps.thebase.in/)
+- 月額課金による個別機能拡張  
+(https://apps.thebase.in/)
 ### stores
 (https://stores.jp/)
 - baseの競合
@@ -36,12 +36,12 @@ ECサイトの構築について調べてみた。
 ### カラーミーショップ
 (https://shop-pro.jp/)
 - より多機能
-- ¥900-/月〜
-	(https://shop-pro.jp/pricing)
+- ¥900-/月〜  
+(https://shop-pro.jp/pricing)
 - amazon pay対応（¥2000-/月）
 ### （参考）goope
 [https://goope.jp/]
 - Webサイト作成用
-- ¥1000-/月〜
-	(https://goope.jp/service/price)
+- ¥1000-/月〜  
+(https://goope.jp/service/price)
 - ¥100-/月でカラーミーショップと連携
