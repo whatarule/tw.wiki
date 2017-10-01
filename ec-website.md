@@ -6,8 +6,8 @@ ECサイトの構築について調べてみた。
 1. EC-cube + 決済モジュール
 - amazon payは制作会社経由のみ
 2. Wordpress + プラグイン（woo commerce）
-	公式HP (https://woocommerce.com/)
-	日本語HP（非公式？） (https://wc.artws.info/)
+	  公式HP (https://woocommerce.com/)
+	  日本語HP（非公式？） (https://wc.artws.info/)
 - 無料
 - 要セキュリティ対策
 - amazon pay対応
